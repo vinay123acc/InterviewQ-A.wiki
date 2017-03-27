@@ -15,10 +15,16 @@ There are two important rules for a classical Layered Architecture to be correct
 1.	All the dependencies go in one direction, from presentation to infrastructure. (Well, handling persistence and domain are a bit tricky because the infrastructure layer often saves domain objects directly, so it actually knows about the classes in the domain)
 2.	No logic related to one layer’s concern should be placed in another layer. For instance, no domain logic or database queries should be done in the UI.
 
-**Benefits of a Layered Architecture**
+**Benefits of a Layered Architecture**  
+
+
 •	Simplicity – the concept is very easy to learn and visible in the project at first grasp.
 •	Consistent across different projects – the layers and so the overall code organization is pretty much the same in every layered project.
-•	Browsability from a technical perspective – when you want to change something in some/all objects of a given kind, they’re very easy to find and they’re kept all together.
-**Drawbacks of a Layered Architecture**
+•	Browsability from a technical perspective – when you want to change something in some/all objects of a given kind, they’re very easy to find and they’re kept all together.  
+
+
+**Drawbacks of a Layered Architecture**  
+
+
 •	No built-in scalability – when the project grows too much, you need to find a key to organizing it further by yourself. The principles of Layered Architecture won’t help you.
 •	Hidden use cases – you can’t really say what a project is doing by simply looking at the code organization. You need to at least read the class names and, unfortunately, sometimes even the implementation.
