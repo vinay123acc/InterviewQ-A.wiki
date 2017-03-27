@@ -4,9 +4,11 @@
 •	The main design principle behind an MLA is the Separation of Concerns (SoC). 	
 o	Concerns are the different aspects of software functionality. For instance, the "business logic" of software is a concern, and the interface through which a person uses this logic is another.
 o	The separation of concerns is keeping the code for each of these concerns separate. Changing the interface should not require changing the business logic code, and vice versa.
-o	Model-View-Controller (MVC) design pattern is an excellent example of separating these concerns for better software maintainability.
+o	Model-View-Controller (MVC) design pattern is an excellent example of separating these concerns for better software maintainability.  
+
 **What Is Layered Architecture?**
-A Layered Architecture, as I understand it, is the organization of the project structure into four main categories: presentation, application, domain, and infrastructure. Each of the layers contains objects related to the particular concern it represents.
+A Layered Architecture, is the organization of the project structure into four main categories: presentation, application, domain, and infrastructure. Each of the layers contains objects related to the particular concern it represents.  
+
 •	The presentation layer contains all of the classes responsible for presenting the UI to the end-user or sending the response back to the client (in case we’re operating deep in the back-end).
 •	The application layer contains all the logic that is required by the application to meet its functional requirements and, at the same time, is not a part of the domain rules. In most systems that I've worked with, the application layer consisted of services orchestrating the domain objects to fulfill a use case scenario.
 •	The domain layer represents the underlying domain, mostly consisting of domain entities and, in some cases, services. Business rules, like invariants and algorithms, should all stay in this layer.
